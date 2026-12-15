@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-DOMAIN.example/sitemap.xml
+Sitemap: https://agispecialist.github.io/open-for-bookings-studio/sitemap.xml

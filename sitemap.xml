@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://YOUR-DOMAIN.example/</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/services.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/demos.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/pricing.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/about.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/contact.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/privacy.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/terms.html</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/services.html</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/demos.html</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/pricing.html</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/about.html</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/contact.html</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/privacy.html</loc></url>
+<url><loc>https://agispecialist.github.io/open-for-bookings-studio/terms.html</loc></url>
 </urlset>
